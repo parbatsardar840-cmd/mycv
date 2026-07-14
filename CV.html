@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karina Kumari Sardar - CV</title>
+
+<style>
+body{
+    margin:0;
+    background:#f4f4f4;
+    font-family:Arial,sans-serif;
+}
+
+.buttons{
+    text-align:center;
+    padding:20px;
+}
+
+button{
+    padding:12px 25px;
+    margin:10px;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.print{
+    background:#0b5394;
+    color:white;
+}
+
+.download{
+    background:#28a745;
+    color:white;
+}
+
+.cv{
+    width:850px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.photo{
+    width:130px;
+    height:160px;
+    border:2px solid #000;
+    object-fit:cover;
+}
+
+h1{
+    color:#003366;
+    margin-bottom:5px;
+}
+
+h2{
+    color:#003366;
+    border-bottom:2px solid #003366;
+    padding-bottom:5px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table,th,td{
+    border:1px solid #ddd;
+}
+
+th{
+    background:#003366;
+    color:white;
+}
+
+th,td{
+    padding:10px;
+}
+
+ul{
+    line-height:1.8;
+}
+
+@media print{
+
+.buttons{
+display:none;
+}
+
+body{
+background:white;
+}
+
+.cv{
+box-shadow:none;
+width:100%;
+}
+
+}
+</style>
+
+<script>
+
+function printCV(){
+window.print();
+}
+
+function downloadCV(){
+const html=document.documentElement.outerHTML;
+const blob=new Blob([html],{type:"text/html"});
+const a=document.createElement("a");
+a.href=URL.createObjectURL(blob);
+a.download="Karina_Kumari_Sardar_CV.html";
+a.click();
+}
+
+</script>
+
+</head>
+
+<body>
+
+
+
+</div>
+
+<div class="cv">
+
+<div class="header">
+
+<div>
+
+<h1>KARINA KUMARI SARDAR</h1>
+
+<p><b>Phone:</b> 9820681516</p>
+
+<p><b>Email:</b> karinasardar420@gmail.com</p>
+
+<p><b>Address:</b> Dakneshwori Municipality, Saptari, Nepal</p>
+
+</div>
+
+<img src="photo.jpg" class="photo" alt="Passport Photo">
+
+</div>
+
+<h2>Career Objective</h2>
+
+<p>
+A motivated and hardworking +2 graduate seeking an entry-level position at
+Bhatbhateni Supermarket. I am eager to learn quickly, provide excellent
+customer service, and contribute positively to the organization.
+</p>
+
+<h2>Personal Information</h2>
+
+<table>
+
+<tr>
+<td><b>Name</b></td>
+<td>Karina Kumari Sardar</td>
+</tr>
+
+<tr>
+<td><b>Date of Birth</b></td>
+<td>April 18, 2006</td>
+</tr>
+
+<tr>
+<td><b>Gender</b></td>
+<td>Female</td>
+</tr>
+
+<tr>
+<td><b>Nationality</b></td>
+<td>Nepali</td>
+</tr>
+
+<tr>
+<td><b>Marital Status</b></td>
+<td>Single</td>
+</tr>
+
+</table>
+
+<h2>Education</h2>
+
+<table>
+
+<tr>
+
+<th>Level</th>
+
+<th>School</th>
+
+<th>Result</th>
+
+</tr>
+
+<tr>
+
+<td>SEE</td>
+
+<td>Saraswati Secondary School, Dadabairiya, Morang</td>
+
+<td>GPA 1.65</td>
+
+</tr>
+
+<tr>
+
+<td>Class XII (+2)</td>
+
+<td>Saraswati Secondary School, Dadabairiya, Morang</td>
+
+<td>GPA 2.84</td>
+
+</tr>
+
+</table>
+
+<h2>Skills</h2>
+
+<ul>
+
+<li>Good Communication Skill</li>
+
+<li>Customer Service</li>
+
+<li>Team Work</li>
+
+<li>Hardworking</li>
+
+<li>Honest and Responsible</li>
+
+<li>Quick Learner</li>
+
+</ul>
+
+<h2>Languages</h2>
+
+<ul>
+
+<li>Nepali</li>
+
+<li>  Basic English</li>
+
+<li> Basic Hindi</li>
+
+</ul>
+
+<h2>Work Experience</h2>
+
+<p><b>Fresher</b></p>
+
+<h2>Declaration</h2>
+
+<p>
+I hereby declare that the above information is true and correct to the best of my knowledge.
+</p>
+
+<br><br>
+
+<table style="border:none;">
+
+<tr style="border:none;">
+
+<td style="border:none;">
+<b>Date:</b> __________________
+</td>
+
+<td style="border:none;text-align:right;">
+<b>Signature:</b> __________________
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>
